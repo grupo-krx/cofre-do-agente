@@ -1,0 +1,68 @@
+# O que nunca vai para o cofre de versões, no GitHub (padrão de agente KRX)
+# Dado de pessoa, senha e código de acesso ficam só no computador.
+# Modelo sem dado de pessoa só entra com o sim do dono do agente (git add -f).
+
+# planilhas, PDFs, documentos e apresentações
+*.xls
+*.xlsx
+*.xlsm
+*.csv
+*.ods
+*.pdf
+*.doc
+*.docx
+*.odt
+*.ppt
+*.pptx
+
+# imagens, áudio e vídeo
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.heic
+*.bmp
+*.mp3
+*.m4a
+*.ogg
+*.wav
+*.mp4
+*.mov
+
+# senhas, chaves e códigos de acesso
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*senha*
+*token*
+*credencia*
+*credential*
+*secret*
+*password*
+*api_key*
+*apikey*
+service-account*.json
+client_secret*.json
+id_rsa*
+id_ed25519*
+id_ecdsa*
+*.ppk
+*.kdbx
+.netrc
+.npmrc
+.pypirc
+
+# a pasta que nenhuma I.A. abre (os mesmos nomes que a trava tranca: Sem IA, sem-ia,
+# sem_ia, SemIA..., com maiúscula ou não, porque no Mac e no Linux o Git diferencia)
+[Ss][Ee][Mm][ _-][Ii][Aa]/
+[Ss][Ee][Mm][Ii][Aa]/
+
+# arquivos do computador
+.DS_Store
+Thumbs.db
+desktop.ini
+.claude/settings.local.json
